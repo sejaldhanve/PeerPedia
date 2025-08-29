@@ -1,0 +1,100 @@
+.events-container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1976d2;
+  text-align: center;
+}
+
+.subheading {
+  text-align: center;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.events-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.create-btn {
+  margin-left: auto;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 60px;
+}
+
+.event-card {
+  border-radius: 12px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 8px;
+}
+
+.event-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.event-chip {
+  background: #e3f2fd;
+}
+
+.event-badge {
+  font-size: 12px;
+}
+
+.event-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.event-info {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.registrations {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 6px 0;
+}
+
+.reg-label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress-bar {
+  height: 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.organizer {
+  margin: 8px 0;
+}
+
+.register-btn {
+  margin-top: 10px;
+}
